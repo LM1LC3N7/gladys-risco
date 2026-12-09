@@ -124,6 +124,7 @@ up to date at the end of every milestone.
   `smoke-sensor`, `leak-sensor`), no unit at all.
 - **Not checked**: Docker is not installed on this PC, so no image build and
   no end-to-end test in a container; never run against a real panel.
+- Logo (2026-12-09): official, header of riscogroup.com (white logo-inverted.png on a dark card); terms (en/risco-terms-conditions) have no logo clause; owner Risco Group read in the footer.
 
 ## Decisions after the review (2026-10-18)
 

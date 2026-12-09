@@ -140,3 +140,5 @@ Everything stays on your network: the integration only talks to the panel.
 
 Apache-2.0. Protocol logic ported from pyrisco (MIT, On Freund): see
 `THIRD_PARTY_NOTICES.md`.
+
+Risco and its logo are trademarks of Risco Group. This integration is unofficial and is not affiliated with, endorsed or sponsored by Risco Group.

@@ -148,3 +148,5 @@ Tout reste sur votre réseau : l'intégration ne parle qu'à la centrale.
 
 Apache-2.0. Logique de protocole portée de pyrisco (MIT, On Freund) : voir
 `THIRD_PARTY_NOTICES.md`.
+
+Risco et son logo sont des marques de Risco Group. Cette intégration est non officielle, sans lien avec Risco Group ni approuvée par Risco Group.

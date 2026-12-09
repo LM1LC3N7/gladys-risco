@@ -42,3 +42,5 @@ panel). See `CLAUDE.md` and `TODO.md`.
 Apache-2.0 (`LICENSE`). The local protocol is ported from
 [pyrisco](https://github.com/OnFreund/pyrisco) 0.8.1 by On Freund (MIT): see
 `THIRD_PARTY_NOTICES.md`.
+
+Risco and its logo are trademarks of Risco Group. This integration is unofficial and is not affiliated with, endorsed or sponsored by Risco Group.

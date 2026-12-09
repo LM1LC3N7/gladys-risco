@@ -65,3 +65,5 @@ included); an error answer without id after a timeout is ambiguous and the
 id is not taken back then; a command answered neither ACK nor an error is
 "sent, not confirmed" (pyrisco reads it as a failure). The cloud part of
 pyrisco (`pyrisco/cloud/`) is not ported.
+
+Risco and its logo are trademarks of Risco Group. This integration is unofficial and is not affiliated with, endorsed or sponsored by Risco Group.
